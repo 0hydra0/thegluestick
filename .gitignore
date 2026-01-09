@@ -1,0 +1,67 @@
+*.pyc
+*.DS_Store
+*.swp
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# --------------------
+# Logs & temp files
+# --------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# --------------------
+# Jupyter / notebooks
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
+# Environment variables
+# --------------------
+.env
+.env.*
+
+# --------------------
+# IDEs & Editors
+# --------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --------------------
+# OS junk
+# --------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------
+# Git
+# --------------------
+.gitignore~
